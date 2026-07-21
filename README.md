@@ -20,3 +20,4 @@ View your app in AI Studio: https://ai.studio/apps/18e74a98-b6bd-4fbd-b82f-06bfd
    `npm run dev`
 # E-commerce-website-
 # smarttech-e-comnmerce-website-
+# macharia-final-ecommerce
