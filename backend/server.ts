@@ -10,8 +10,8 @@ import fs from 'fs';
 import cors from 'cors';
 import dotenv from 'dotenv';
 import { GoogleGenAI } from '@google/genai';
-import { db } from './db/db';
-import { Product, Booking, Order, BlogPost, FAQ, StoreSettings, Message, Subscriber, MediaPhoto } from './types';
+import { db } from './db/db.js';
+import { Product, Booking, Order, BlogPost, FAQ, StoreSettings, Message, Subscriber, MediaPhoto } from './types.js';
 
 // Load environment variables from .env file in production / local dev
 dotenv.config();

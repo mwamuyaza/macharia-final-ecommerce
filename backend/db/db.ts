@@ -7,17 +7,17 @@
 import { 
   Product, Service, Booking, Order, BlogPost, FAQ, 
   Testimonial, StoreSettings, Message, Subscriber, AuditLog, MediaPhoto 
-} from '../types';
+} from '../types.js';
 import { 
   initialProducts, initialServices, initialBlogPosts, 
   initialFAQs, initialTestimonials, initialSettings, initialPhotos 
-} from './seedData';
+} from './seedData.js';
 import {
   connectMongoDB, getIsConnected,
   MongoProduct, MongoService, MongoBooking, MongoOrder, 
   MongoBlogPost, MongoFAQ, MongoTestimonial, MongoStoreSettings, 
   MongoMessage, MongoSubscriber, MongoAuditLog, MongoMediaPhoto
-} from './mongoose';
+} from './mongoose.js';
 
 // Runtime memory cache for high-speed reads (sub-millisecond response)
 let cache = {

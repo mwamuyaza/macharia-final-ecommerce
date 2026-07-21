@@ -7,7 +7,7 @@ import mongoose from 'mongoose';
 import { 
   Product, Service, Booking, Order, BlogPost, FAQ, 
   Testimonial, AuditLog, Message, Subscriber, StoreSettings, MediaPhoto 
-} from '../types';
+} from '../types.js';
 
 // Connection state helper
 let isConnected = false;

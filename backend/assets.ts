@@ -5,7 +5,7 @@
  * and descriptions displayed across the website.
  */
 
-import { MediaPhoto } from './types';
+import { MediaPhoto } from './types.js';
 
 export const ecommerceAssets: MediaPhoto[] = [
   {
