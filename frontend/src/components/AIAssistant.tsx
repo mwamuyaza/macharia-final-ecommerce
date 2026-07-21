@@ -5,6 +5,7 @@
 
 import React, { useState, useRef, useEffect } from 'react';
 import { Bot, X, Send, Sparkles, MessageCircle, AlertCircle } from 'lucide-react';
+import { API_BASE } from '../config';
 
 interface Message {
   sender: 'user' | 'bot';

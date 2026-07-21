@@ -16,6 +16,7 @@ import Footer from './components/Footer';
 import AIAssistant from './components/AIAssistant';
 import AdminDashboard from './components/AdminDashboard';
 import { Product, Service, Booking, StoreSettings, FAQ, BlogPost, Testimonial, MediaPhoto } from './types';
+import { API_BASE } from './config';
 
 export default function App() {
   // Navigation & View Router

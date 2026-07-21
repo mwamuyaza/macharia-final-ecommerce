@@ -11,6 +11,7 @@ import {
   Camera, Image, UploadCloud, Copy, Download
 } from 'lucide-react';
 import { Product, Booking, Order, StoreSettings, Message, AuditLog, MediaPhoto, BlogPost } from '../types';
+import { API_BASE } from '../config';
 
 interface AdminDashboardProps {
   adminToken: string;

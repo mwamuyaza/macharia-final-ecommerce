@@ -6,6 +6,7 @@
 import React, { useState } from 'react';
 import { Mail, Phone, MapPin, Send, ShieldCheck, Facebook, Twitter, Instagram, HelpCircle } from 'lucide-react';
 import { StoreSettings } from '../types';
+import { API_BASE } from '../config';
 
 interface FooterProps {
   settings: StoreSettings;

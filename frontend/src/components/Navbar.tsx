@@ -6,6 +6,7 @@
 import React, { useState } from 'react';
 import { ShoppingCart, User, LogOut, Menu, X, Trash2, ShieldCheck, MapPin, Phone, Mail, CheckCircle } from 'lucide-react';
 import { Product, StoreSettings } from '../types';
+import { API_BASE } from '../config';
 
 interface NavbarProps {
   settings: StoreSettings;
