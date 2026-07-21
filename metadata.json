@@ -1,0 +1,6 @@
+{
+  "name": "SmartTech Electronics",
+  "description": "SmartTech Electronics - Premium Electronics E-Commerce & Repair/Installation Services (CCTV, Solar, TV, Phone, AC, Fridge, Freezer)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

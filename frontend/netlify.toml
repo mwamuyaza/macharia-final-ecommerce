@@ -1,0 +1,13 @@
+# SMARTTECH ELECTRONICS - STANDALONE FRONTEND NETLIFY DEPLOYMENT CONFIG
+# Configure standard Single Page Application routing redirects and secure proxying.
+
+[[redirects]]
+  from = "/api/*"
+  to = "https://your-smarttech-backend.onrender.com/api/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
